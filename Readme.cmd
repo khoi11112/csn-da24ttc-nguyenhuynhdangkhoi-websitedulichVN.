@@ -1,5 +1,4 @@
 
-@echo off
 echo ======================================================
 echo Huong dan su dung - Website gioi thieu du lich VN
 echo SV: Nguyen Huynh Dang Khoi - MSSV: 110124099
